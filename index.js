@@ -14,6 +14,10 @@ const users = [
 app.get("/users", (req, res) => {
   res.send(users);
 });
+app.post("/users", (req, res) => {
+    console.log("Post method is working");
+    res.send("Post method is working");
+})
 
 app.get("/about", (req, res) => {
   res.send("About API from express.js....!!!");
